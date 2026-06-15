@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Job Automation App</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Job Automation Application</h1>
+
+      <div class="card">
+        <h2>Search Jobs</h2>
+
+        <input type="text" id="keyword" placeholder="e.g. (Java Developer)" />
+
+        <input type="text" id="type" placeholder="e.g. (Contract)" />
+
+        <button onclick="searchJobs()">Search Jobs</button>
+      </div>
+
+      <div class="card">
+        <h2>Results</h2>
+        <div id="results"></div>
+      </div>
+
+      <div class="card">
+        <h2>Upload Resume</h2>
+
+        <input type="file" id="resume" />
+
+        <button onclick="uploadResume()">Upload Resume</button>
+      </div>
+
+      <div class="card">
+        <h2>Send Email</h2>
+
+        <input type="email" id="email" placeholder="Recruiter Email" />
+
+        <button onclick="sendEmail()">Send Email</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

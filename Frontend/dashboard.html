@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Job Dashboard</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="top-bar">
+        <h1>Job Automation Dashboard</h1>
+
+        <button class="logout-btn" onclick="logout()">Logout</button>
+      </div>
+
+      <div class="card">
+        <h2>Search Jobs</h2>
+
+        <input type="text" id="keyword" placeholder="Java Developer" />
+
+        <input type="text" id="type" placeholder="Full Time / Contract" />
+
+        <button onclick="searchJobs()">Search Jobs</button>
+      </div>
+
+      <div class="card">
+        <h2>Job Results</h2>
+
+        <div id="results"></div>
+      </div>
+
+      <div class="card">
+        <h2>Upload Resume</h2>
+
+        <input type="file" id="resume" />
+
+        <button onclick="uploadResume()">Upload Resume</button>
+      </div>
+
+      <div class="card">
+        <h2>Apply via Email</h2>
+
+        <input type="email" id="email" placeholder="Recruiter Email" />
+
+        <button onclick="sendEmail()">Send Application</button>
+      </div>
+    </div>
+
+    <script src="auth.js"></script>
+  </body>
+</html>
